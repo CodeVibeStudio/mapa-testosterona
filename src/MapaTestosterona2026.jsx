@@ -8,7 +8,7 @@ import React, { useState, useMemo, useCallback } from 'react';
 const BRAND_ASSETS = {
   googlePlay: '/assets/google_play_badge.png',   // Ícone 1 — Selo Google Play
   appIcon: '/assets/icone_app.webp',             // Ícone 2 — Controle de Injetáveis
-  instagram: '/assets/instagram_icon.jpg',       // Ícone 3 — Instagram
+  instagram: '/assets/instagram_icon.png',       // Ícone 3 — Instagram
   codeVibeLogo: '/assets/logo.webp',             // Ícone 4 — CodeVibe Studio
 };
 
